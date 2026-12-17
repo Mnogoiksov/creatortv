@@ -20,6 +20,12 @@ Captured from an isolated copy of the original Next.js frontend using its built-
 ### Studio sign-in
 ![Studio entry](screenshots/02-studio-entry.png)
 
+### Channel guide and programming schedule
+
+![Channel guide](screenshots/03-channel-schedule.png)
+
+The original TV Mode UI rendered a fictional channel and five schedule blocks from an isolated local mock API. No actual streaming or production scheduler execution was performed.
+
 ## Architecture
 
 ```mermaid
